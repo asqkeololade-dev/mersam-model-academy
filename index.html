@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mersam Model Academy</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#fff;
+color:#333;
+line-height:1.6;
+}
+
+header{
+background:#006400;
+padding:15px 8%;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:white;
+}
+
+.logo span{
+color:#800020;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:20px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+height:90vh;
+background:
+linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:24px;
+margin-bottom:20px;
+}
+
+.btn{
+background:#800020;
+color:white;
+padding:15px 30px;
+text-decoration:none;
+border-radius:5px;
+display:inline-block;
+}
+
+section{
+padding:80px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:40px;
+margin-bottom:40px;
+color:#006400;
+}
+
+.about-box,
+.card{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.about{
+background:#f4f4f4;
+}
+
+.principal{
+background:white;
+}
+
+.principal-box{
+max-width:1000px;
+margin:auto;
+padding:40px;
+background:#f8f8f8;
+border-left:8px solid #800020;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card h3{
+color:#006400;
+margin-bottom:15px;
+}
+
+.contact{
+background:#006400;
+color:white;
+text-align:center;
+}
+
+footer{
+background:#003300;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:40px;
+}
+
+nav{
+flex-direction:column;
+gap:15px;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">
+Mersam <span>Model Academy</span>
+</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#academics">Academics</a></li>
+<li><a href="#admission">Admissions</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<h1>Mersam Model Academy</h1>
+
+<p>Truly Inspired To Be Exceptional</p>
+
+<a href="#admission" class="btn">
+Apply For Admission
+</a>
+
+</div>
+
+</section>
+
+<section id="about" class="about">
+
+<h2 class="section-title">
+About Our School
+</h2>
+
+<div class="about-box">
+
+<p>
+
+Mersam Model Academy is a prestigious Nursery,
+Primary and Secondary School located at
+No. 8 Abulihimen Street, Uwenboh,
+Ekpoma, Edo State, Nigeria.
+
+Founded on September 19, 2018,
+the school is committed to academic excellence,
+leadership development and character building.
+
+We provide a safe and inspiring environment
+where students can discover their talents,
+develop confidence and achieve their full potential.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="principal">
+
+<h2 class="section-title">
+
+Principal's Welcome Message
+
+</h2>
+
+<div class="principal-box">
+
+<p>
+
+Welcome to Mersam Model Academy.
+
+At our institution, we believe every child
+has the ability to become exceptional.
+
+Our dedicated staff, modern learning methods
+and commitment to excellence ensure that
+our students receive quality education and
+strong moral values.
+
+We look forward to helping every learner
+grow academically, socially and morally.
+
+<br><br>
+
+<strong>
+Mrs. Victor Gloria
+</strong>
+
+<br>
+
+Principal
+
+</p>
+
+</div>
+
+</section>
+
+<section id="academics">
+
+<h2 class="section-title">
+
+Academic Programmes
+
+</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<h3>Nursery School</h3>
+
+<p>
+
+Early childhood education focused on
+creativity, confidence and foundational learning.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Primary School</h3>
+
+<p>
+
+Building strong literacy, numeracy and
+problem-solving skills.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Secondary School</h3>
+
+<p>
+
+Preparing students for examinations,
+leadership and future careers.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">
+
+Vision & Mission
+
+</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<h3>Our Vision</h3>
+
+<p>
+
+To become a leading institution producing
+exceptional learners equipped for global success.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Our Mission</h3>
+
+<p>
+
+To provide quality education through innovation,
+discipline and academic excellence.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<h2>Contact Us</h2>
+
+<br>
+
+<p>
+📍 No. 8 Abulihimen Street,
+Uwenboh, Ekpoma,
+Edo State, Nigeria
+</p>
+
+<br>
+
+<p>
+📞 08149289076
+</p>
+
+<br>
+
+<p>
+📧 akinlosotu207@gmail.com
+</p>
+
+<br>
+
+<p>
+🕒 Monday - Friday
+8:00 AM - 5:00 PM
+</p>
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 Mersam Model Academy.
+All Rights Reserved.
+
+</p>
+
+</footer>
+
+<a
+class="whatsapp"
+href="https://wa.me/2348149289076"
+target="_blank">
+
+WhatsApp
+
+</a>
+
+</body>
+</html>
+<section id="admission">
+
+<h2 class="section-title">
+Admissions
+</h2>
+
+<div class="about-box">
+
+<p>
+Admissions are open for Nursery, Primary and Secondary classes.
+
+Interested parents can complete the form below.
+</p>
+
+<br>
+
+<form>
+
+<input type="text" placeholder="Student Full Name" required><br><br>
+
+<input type="text" placeholder="Parent/Guardian Name" required><br><br>
+
+<input type="tel" placeholder="Phone Number" required><br><br>
+
+<input type="email" placeholder="Email Address"><br><br>
+
+<select required>
+
+<option>Select Class</option>
+
+<option>Nursery</option>
+
+<option>Primary</option>
+
+<option>Secondary</option>
+
+</select>
+
+<br><br>
+
+<button class="btn">
+Submit Application
+</button>
+
+</form>
+
+</div>
+
+</section><section>
+
+<h2 class="section-title">
+School Gallery
+</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Classroom Learning</h3>
+<p>Modern and engaging learning environment.</p>
+</div>
+
+<div class="card">
+<h3>Science Activities</h3>
+<p>Practical education and innovation.</p>
+</div>
+
+<div class="card">
+<h3>Sports & Recreation</h3>
+<p>Building healthy minds and bodies.</p>
+</div>
+
+</div>
+
+</section><section>
+
+<h2 class="section-title">
+Our Staff
+</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<h3>Mrs. Victor Gloria</h3>
+
+<p>
+Principal
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Academic Team</h3>
+
+<p>
+Qualified and experienced educators committed to excellence.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Support Staff</h3>
+
+<p>
+Dedicated personnel ensuring a safe and productive environment.
+</p>
+
+</div>
+
+</div>
+
+</section><section>
+
+<h2 class="section-title">
+Student Services
+</h2>
+
+<div style="text-align:center;">
+
+<a href="#" class="btn">
+Student Portal
+</a>
+
+&nbsp;&nbsp;
+
+<a href="#" class="btn">
+Result Checker
+</a>
+
+</div>
+
+</section><section>
+
+<h2 class="section-title">
+School Fees Information
+</h2>
+
+<div class="about-box">
+
+<p>
+
+For current school fees and payment schedules,
+please contact the school administration.
+
+Phone:
+08149289076
+
+</p>
+
+</div>
+
+</section>
